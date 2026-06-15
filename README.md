@@ -1,0 +1,1 @@
+A simple tool (`render.py`) for rendering Claude Code .jsonl transcripts to HTML for sharing, plus a transcript of a session with Fable, pre-takedown.
